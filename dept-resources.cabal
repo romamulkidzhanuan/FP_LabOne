@@ -1,0 +1,16 @@
+cabal-version:      3.0
+name:               dept-resources
+version:            0.1.0.0
+
+executable dept-resources
+  main-is:            Main.hs
+  hs-source-dirs:     app, src
+  other-modules:
+    DB.Connection
+    DB.ResourceRepo
+  build-depends:
+    base >=4.14 && <5,
+    HDBC,
+    HDBC-odbc,
+    text
+  default-language:   Haskell2010
